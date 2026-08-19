@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task & Score Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Task & Score Tracker</h1>
+
+    <form id="task-form">
+
+        <input
+            type="text"
+            id="task-name"
+            placeholder="Enter Task Name"
+        >
+
+        <input
+            type="number"
+            id="task-points"
+            placeholder="Points (1-100)"
+        >
+
+        <button type="submit">
+            Add Task
+        </button>
+
+    </form>
+
+    <div id="status">
+        
+    </div>
+
+    <ul id="task-list"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
